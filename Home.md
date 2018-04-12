@@ -7,6 +7,7 @@ There is the following list of functionality:
 * tree hierarchy support, collapsing included;
 * support of about 2000 tree items;
 * custom horizontal and vertical scrolling;
+* batch collecting saving approach;
 * reactive total calculation.
 
  
